@@ -1,0 +1,25 @@
+{
+  "name": "2025-its-genai-devs-structured-tools",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "structured-output": "node --env-file=.env structured-sample.mjs",
+    "tool-calling": "node --env-file=.env tool-calling.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/koldovsky/2025-its-genai-devs-structured-tools.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/koldovsky/2025-its-genai-devs-structured-tools/issues"
+  },
+  "homepage": "https://github.com/koldovsky/2025-its-genai-devs-structured-tools#readme",
+  "dependencies": {
+    "openai": "^6.6.0",
+    "zod": "^4.1.12"
+  }
+}
